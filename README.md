@@ -10,6 +10,7 @@ Each folder belongs to one episode.
 | Episode | Misconfig | Script |
 | --- | --- | --- |
 | 1 | GPO linked, wallpaper never shows (User settings on a computer-only OU, no loopback) | [ep01-gpo-wallpaper-loopback](ep01-gpo-wallpaper-loopback/) |
+| 2 | Cleanup script deleted every domain user (local-user script run on a DC) | [ep02-ad-delete-protection](ep02-ad-delete-protection/) |
 
 ## Before you run anything
 
